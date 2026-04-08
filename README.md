@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hi there 👋, I'm Sahil Dubey
 
-<!--
-**sahilupi/sahilupi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MD/CTO @ [TechTweek Infotech](https://www.techtweekinfotech.com)** — AWS Advanced Consulting Partner based in Mohali, India.
 
-Here are some ideas to get you started:
+I lead full-stack engineering across DevOps, Cloud Infrastructure, InfoSec, Compliance Audit (ISO 27001, SOC 2, PCI DSS, HIPAA), and SaaS product development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Personal site:** [sahildubey.us](https://sahildubey.us)
+🏢 **Company:** [techtweekinfotech.com](https://www.techtweekinfotech.com)
+🔐 **Compliance arm:** [pentagoninfosec.com](https://pentagoninfosec.com)
+💼 **LinkedIn:** [linkedin.com/in/sahil-dubey-075b743a](https://www.linkedin.com/in/sahil-dubey-075b743a/)
+
+---
+
+#### What I Build
+- **Pentagon Compliance Portal** — Multi-tenant compliance SaaS (Node.js / PostgreSQL / Express)
+- **TechTweek CRM** — End-to-end client management with AI proposal generation
+- **VPS Infrastructure** — Apache + PHP-FPM + PM2 + Docker, multi-site hosting on AWS
+- **CI/CD Pipelines** — AWS CodeCommit / CodeBuild / CodeDeploy automation
+
+#### Tech Stack
+`AWS` `Node.js` `PostgreSQL` `Python` `Docker` `Terraform` `Ansible` `Kubernetes` `React` `Next.js` `Apache` `Linux`
+
+#### Services
+DevOps • Cloud Architecture • InfoSec • Compliance Audit • Web/App Development • Managed Hosting
+
+📫 **Reach me:** sahil@techtweekinfotech.com
+
+---
+
+*Visit [sahildubey.us](https://sahildubey.us) for my portfolio and consulting services.*
