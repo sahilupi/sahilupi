@@ -4,7 +4,7 @@
 
 I design, build and operate the full stack behind regulated businesses: multi-account AWS landing zones, Terraform/EKS/CI-CD platforms, 24/7 NOC operations — and the compliance layer on top (SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR, DPDP) as a CISA-certified auditor.
 
-🌐 [sahildubey.us](https://sahildubey.us) · 💼 [LinkedIn](https://www.linkedin.com/in/sahil-dubey-075b743a/) · 📅 [Book a 30-min strategy call](https://sahildubey.us/#book) · 🏅 [CISA](https://www.credly.com/badges/d6324c24-4537-421b-a0c1-b34a430c1c50) · [AWS SA Pro](https://www.credly.com/badges/bb2983de-3ff1-4d2f-8a5a-dff95e6113da) · [Azure Administrator](https://learn.microsoft.com/en-us/users/sahildubey-4326/credentials/b93029cf3aa2008e)
+🌐 [sahildubey.us](https://sahildubey.us) · 💼 [LinkedIn](https://www.linkedin.com/in/sahilupi/) · 📅 [Book a 30-min strategy call](https://sahildubey.us/#book) · 🏅 [CISA](https://www.credly.com/badges/d6324c24-4537-421b-a0c1-b34a430c1c50) · [AWS SA Pro](https://www.credly.com/badges/bb2983de-3ff1-4d2f-8a5a-dff95e6113da) · [Azure Administrator](https://learn.microsoft.com/en-us/users/sahildubey-4326/credentials/b93029cf3aa2008e)
 
 ## Production systems I've built & operate
 
