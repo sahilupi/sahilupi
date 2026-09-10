@@ -1,10 +1,10 @@
 # Sahil Dubey
 
-**MD/CTO @ [TechTweek Infotech](https://www.techtweekinfotech.com)** (AWS Advanced Consulting Partner) · **Cloud, DevOps & Compliance Architect** — 16+ years shipping production AWS. CISA · CISM · AWS Solutions Architect Professional.
+**MD/CTO @ [Techtweek Infotech](https://www.techtweekinfotech.com)** (AWS Advanced Consulting Partner) · founder of **[Praxis-Q](https://praxis-q.com)** (CERT-In empanelled compliance & certification) · **Cloud, DevOps & Compliance Architect** — 16+ years shipping production AWS. CISA · AWS Solutions Architect Professional.
 
-I design, build and operate the full stack behind regulated businesses: multi-account AWS landing zones, Terraform/EKS/CI-CD platforms, 24/7 NOC operations — and the compliance layer on top (SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR, DPDP) as a CISA/CISM-certified auditor.
+I design, build and operate the full stack behind regulated businesses: multi-account AWS landing zones, Terraform/EKS/CI-CD platforms, 24/7 NOC operations — and the compliance layer on top (SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR, DPDP) as a CISA-certified auditor.
 
-🌐 [sahildubey.us](https://sahildubey.us) · 💼 [LinkedIn](https://www.linkedin.com/in/sahil-dubey-075b743a/) · 📅 [Book a 30-min strategy call](https://sahildubey.us/#book)
+🌐 [sahildubey.us](https://sahildubey.us) · 💼 [LinkedIn](https://www.linkedin.com/in/sahil-dubey-075b743a/) · 📅 [Book a 30-min strategy call](https://sahildubey.us/#book) · 🏅 [AWS SA Pro badge](https://www.credly.com/badges/bb2983de-3ff1-4d2f-8a5a-dff95e6113da)
 
 ## Production systems I've built & operate
 
